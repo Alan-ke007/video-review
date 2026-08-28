@@ -1,0 +1,11 @@
+# Xcode / Swift 构建缓存（纯构建产物，体积巨大，绝不入库）
+module-cache/
+
+# macOS 元数据文件
+.DS_Store
+
+# 编译产物：目标文件
+*.o
+
+# 无后缀的编译产物可执行文件（transcribe_audio 由 transcribe_audio.swift 编译生成）
+transcribe_audio
